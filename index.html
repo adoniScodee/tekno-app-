@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tekno App</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="login-container" id="login">
+    <h1>Tekno App</h1>
+    <input type="text" placeholder="E-posta veya Telefon" id="loginInput">
+    <button onclick="login()">Giriş Yap</button>
+  </div>
+
+  <div class="app-container" id="app" style="display:none;">
+    <h2>Hoş Geldin!</h2>
+    <div id="map" class="map"></div>
+    <div class="chat">
+      <h3>Sohbet</h3>
+      <div id="chatBox"></div>
+      <input type="text" id="chatInput" placeholder="Mesaj yaz...">
+      <button onclick="sendMessage()">Gönder</button>
+    </div>
+  </div>
+
+  <script async
+    src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap">
+  </script>
+</body>
+</html>

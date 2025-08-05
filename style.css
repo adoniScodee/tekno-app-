@@ -1,0 +1,52 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+.login-container, .app-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.5);
+  border-radius: 10px;
+}
+
+input, button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background-color: #00c853;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.map {
+  height: 300px;
+  margin-top: 20px;
+}
+
+.chat {
+  margin-top: 20px;
+  background-color: #222;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#chatBox {
+  height: 150px;
+  overflow-y: scroll;
+  border: 1px solid #444;
+  padding: 5px;
+  background-color: #111;
+}
